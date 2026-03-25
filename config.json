@@ -1,0 +1,7 @@
+{
+    "text_file": "steve_jobs.txt",
+    "target_lang": "es",
+    "module": "module1",
+    "output": "screen",
+    "max_sentences": 100
+}
